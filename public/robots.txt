@@ -1,0 +1,29 @@
+
+User-agent: *
+Allow: /
+
+# High priority pages
+Allow: /
+Allow: /properties
+Allow: /property/*
+
+# Static pages
+Allow: /privacy
+Allow: /terms
+
+# Sitemap
+Sitemap: https://roarrealty.ae/api/sitemap.xml
+
+# Block admin and API routes
+Disallow: /admin
+Disallow: /api/
+Disallow: /_next/
+Disallow: /404
+
+# Allow search engines to access images
+Allow: /replit.svg
+Allow: /assets/
+Allow: /picture/
+
+# Crawl delay (optional)
+Crawl-delay: 1
